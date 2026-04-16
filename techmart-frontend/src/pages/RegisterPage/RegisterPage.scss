@@ -1,0 +1,10 @@
+@import '../LoginPage/LoginPage.scss';
+
+.name-row {
+  display: flex;
+  gap: 12px;
+  
+  .name-field {
+    flex: 1;
+  }
+}
